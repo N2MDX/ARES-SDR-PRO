@@ -1,0 +1,13 @@
+ARES-SDR Pro by N2MDX  -  version 2.13.2
+=====================================
+
+To run:  double-click ARES-SDR-Pro.bat  (or ARES.exe).
+
+Requirements:
+  - Windows 10 or 11, 64-bit.
+  - Microsoft .NET Framework 4.x (already on every up-to-date Windows PC).
+
+The Owner's Instruction Manual (PDF) is in this folder.
+
+(c) N2MDX Unlimited. All rights reserved. This is a compiled program;
+the source code is not included and may not be copied, decompiled or redistributed.
