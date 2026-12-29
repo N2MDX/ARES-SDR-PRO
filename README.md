@@ -1,6 +1,6 @@
 ========================================================================
 ARES SDR PRO  —  by N2MDX Unlimited
-Version 2.13.2  (December 2026)
+Version 2.13.43  (December 2026)
 ========================================================================
 
 ARES SDR Pro is the all-in-one edition of ARES SDR: ONE program that runs
@@ -38,7 +38,7 @@ ALSO IN THIS VERSION
   - The spectrum red centre line now draws BEHIND the VFO flag cards and
     call signs instead of cutting through them.
   - Owner's Manual updated with the Protocol 1 & 2 and WDSP chapters
-    (see ARES-SDR-Pro-Owners-Manual-v2.13.2.pdf).
+    (see ARES-SDR-Pro-Owners-Manual-v2.13.43.pdf).
 
 BUILD
   - Run SETUP.bat on Windows (it builds x64 - required for the native WDSP
